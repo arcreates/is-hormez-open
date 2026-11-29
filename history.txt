@@ -1883,3 +1883,4 @@
 <tr><td>21:52</td><td>PIRACY INTENSIFIES</td><td>$116.98</td></tr>
 <tr><td>03:15</td><td>PIRACY INTENSIFIES</td><td>$117.68</td></tr>
 <tr><td>12:33</td><td>PIRACY INTENSIFIES</td><td>$115.33</td></tr>
+<tr><td>20:52</td><td>PIRACY INTENSIFIES</td><td>$112.14</td></tr>
