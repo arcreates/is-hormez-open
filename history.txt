@@ -1888,3 +1888,4 @@
 <tr><td>14:25</td><td>PIRACY INTENSIFIES</td><td>$115.92</td></tr>
 <tr><td>05:02</td><td>Vessels Moving</td><td>$99.25</td></tr>
 <tr><td>00:19</td><td>PIRACY INTENSIFIES</td><td>$111.41</td></tr>
+<tr><td>22:01</td><td>Vessels Moving</td><td>$99.55</td></tr>
