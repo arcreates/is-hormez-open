@@ -1932,3 +1932,4 @@
 <tr><td>22:31</td><td>Vessels Moving</td><td>$100.05</td></tr>
 <tr><td>01:25</td><td>Vessels Moving</td><td>$98.71</td></tr>
 <tr><td>07:04</td><td>Vessels Moving</td><td>$99.22</td></tr>
+<tr><td>13:46</td><td>Vessels Moving</td><td>$100.39</td></tr>
